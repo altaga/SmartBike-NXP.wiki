@@ -3,10 +3,17 @@ Welcome to the SmartBike-NXP wiki!
 ![SGD](https://i.ibb.co/0j1wBrq/SBA.png)
 
 # Table of contents
+* [HTML5](#html5)
 * [MQTT](#mqtt)
 * [NXP](#nxp)
 * [Arduino](#arduino)
 * [References](#references)
+
+## HTML5:
+
+HTML 5 is the fifth and current major version of the HTML standard, and subsumes XHTML. It currently exists in two standardized forms: HTML 5.2 Recommendation by the World Wide Web Consortium (W3C, a broad coalition of organizations), intended primarily for Web content developers; and HTML Living Standard by WHATWG (a small consortium of four browser vendors), intended primarily for browser developers, though it also exists in an abridged Web developer version.There are minor conflicts between the two groups' specifications. 
+
+![HTML5](http://elearningmasters.galileo.edu/wp-content/uploads/2018/05/01-1.jpg)
 
 ## MQTT:
 
