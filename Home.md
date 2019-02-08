@@ -7,6 +7,12 @@ Welcome to the SmartBike-NXP wiki!
 * [Arduino](#arduino)
 * [References](#references)
 
+## MQTT:
+
+MQTT(Message Queuing Telemetry Transport) is an ISO standard publish-subscribe-based messaging protocol. It works on top of the TCP/IP protocol. It is designed for connections with remote locations where a "small code footprint" is required or the network bandwidth is limited. The publish-subscribe messaging pattern requires a message broker. 
+
+![MQTT](https://storage.sbg1.cloud.ovh.net/v1/AUTH_669d7dfced0b44518cb186841d7cbd75/prod_medias/it335ste.jpeg)
+
 ## NXP:
 
 NXP’s Rapid IoT Prototyping Kit is a comprehensive, secure and power-optimized solution designed to accelerate prototype and development of an IoT end node.
